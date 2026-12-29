@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f1ede5">
+  <meta name="description" content="Bienvenue dans notre café. Découvrez notre menu et connectez-vous au Wi-Fi.">
+  <title>Votre Café — Coffee, Moments & Elegance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Accueil">
+        <span class="brand-name" id="cafeName">YOUR CAFÉ</span>
+        <span class="brand-subtitle">COFFEE · MOMENTS · ELEGANCE</span>
+      </a>
+      <span class="header-mark" aria-hidden="true">✳</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A PLACE TO SLOW DOWN</p>
+        <h1>Un moment<br><em>à savourer.</em></h1>
+        <p class="intro">Installez-vous, prenez le temps et profitez d'une belle expérience autour d'un café.</p>
+        <a class="text-link" href="#menu">DÉCOUVRIR NOTRE UNIVERS <span>↘</span></a>
+      </div>
+      <figure class="hero-photo">
+        <img src="cafe-interior.webp" alt="Intérieur élégant du café, avec mobilier beige et bois naturel">
+        <figcaption>Un espace pensé pour vos beaux moments.</figcaption>
+      </figure>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">À LA CARTE</p>
+        <h2>Nos envies du moment</h2>
+        <p>Une sélection à découvrir, préparée avec soin.</p>
+      </div>
+      <a class="menu-card" id="menuLink" href="menu.pdf" target="_blank" rel="noopener">
+        <img src="cafe-interior.webp" alt="Voir le menu du café">
+        <span class="menu-overlay">
+          <span class="menu-kicker">FOOD & DRINKS</span>
+          <strong>Découvrir<br>le menu</strong>
+          <span class="menu-cta">OUVRIR LA CARTE <b>↗</b></span>
+        </span>
+        <span class="image-hint">Appuyez sur l'image pour consulter la carte</span>
+      </a>
+    </section>
+
+    <section class="wifi-section" id="wifi">
+      <div class="wifi-copy">
+        <p class="eyebrow">STAY CONNECTED</p>
+        <h2>Le plaisir<br>de rester connecté.</h2>
+        <p>Scannez ce QR code avec votre téléphone pour rejoindre notre réseau Wi-Fi.</p>
+        <div class="wifi-details">
+          <span class="wifi-dot"></span>
+          <span id="wifiNetworkLabel">Réseau : à configurer</span>
+        </div>
+      </div>
+      <div class="qr-card">
+        <div id="wifiQr" class="qr-code" aria-label="QR code de connexion Wi-Fi">
+          <span class="qr-placeholder">QR</span>
+        </div>
+        <strong>SCAN TO CONNECT</strong>
+        <span class="qr-caption">Connexion simple et rapide</span>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span id="footerCafeName">YOUR CAFÉ</span>
+      <span>Un accueil chaleureux, à chaque visite.</span>
+      <span class="footer-star">✳</span>
+    </footer>
+  </main>
+</body>
+</html>
